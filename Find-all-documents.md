@@ -1,4 +1,4 @@
-# How to find all documents with .find({ watchedTags: <Array filled with strings> })
+# How to find all documents with .find({ watchedTags })
 
 ```javascript
 
@@ -65,7 +65,7 @@ var tag = new Tag({
 tag.find({ watchedTags: fullStack }).exec().documents // Returns all documents matching the specified tags
 ```
 
-# How to find all documents with .find({ ignoredTags: <Array filled with strings> })
+# How to find all documents with .find({ ignoredTags })
 
 ```javascript
 
